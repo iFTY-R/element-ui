@@ -11,6 +11,9 @@
     "web-types.json"
   ],
   "typings": "types/index.d.ts",
+  "engines": {
+    "node": "12.x || 14.x"
+  },
   "scripts": {
     "bootstrap": "yarn || npm i",
     "build:file": "node build/bin/iconInit.js & node build/bin/build-entry.js & node build/bin/i18n.js & node build/bin/version.js",
